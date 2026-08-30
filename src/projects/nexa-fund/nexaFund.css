@@ -1,0 +1,445 @@
+/* ================================
+   NEXA FUND
+   Modern Farming Investment Page
+================================ */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f8f5;
+  color: #17251b;
+}
+
+/* Main Page */
+.nexa-page {
+  min-height: 100vh;
+  background:
+    linear-gradient(180deg, #f7fff9 0%, #eef7f0 100%);
+}
+
+/* Header */
+.nexa-header {
+  background: linear-gradient(135deg, #075c32, #0c8a4b);
+  color: white;
+  padding: 22px 20px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+.nexa-header h1 {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.nexa-header p {
+  margin: 7px 0 0;
+  font-size: 15px;
+  opacity: 0.92;
+}
+
+/* Hero */
+.nexa-hero {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 22px 18px 10px;
+}
+
+.nexa-hero-box {
+  min-height: 260px;
+  border-radius: 22px;
+  overflow: hidden;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0, 75, 40, 0.92),
+      rgba(0, 75, 40, 0.45),
+      rgba(0, 0, 0, 0.05)
+    ),
+    url("./assets/farming.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  padding: 35px;
+  color: white;
+}
+
+.nexa-hero-content {
+  max-width: 600px;
+}
+
+.nexa-hero-content h2 {
+  font-size: 34px;
+  margin: 0 0 12px;
+  font-weight: 800;
+}
+
+.nexa-hero-content p {
+  font-size: 17px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Reward boxes */
+.nexa-rewards {
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 0 18px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.reward-box {
+  background: white;
+  border-radius: 16px;
+  padding: 18px;
+  text-align: center;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+  border: 1px solid #dce9df;
+}
+
+.reward-box span {
+  display: block;
+  font-size: 14px;
+  color: #617066;
+  margin-bottom: 7px;
+}
+
+.reward-box b {
+  font-size: 24px;
+  color: #08753e;
+}
+
+/* Section */
+.nexa-section {
+  max-width: 1200px;
+  margin: 35px auto;
+  padding: 0 18px;
+}
+
+.nexa-section-title {
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.nexa-section-title h2 {
+  margin: 0;
+  color: #075c32;
+  font-size: 28px;
+}
+
+.nexa-section-title p {
+  margin: 7px 0 0;
+  color: #68766c;
+}
+
+/* Level */
+.level-title {
+  margin: 35px 0 16px;
+  padding: 13px 18px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #075c32, #0c8a4b);
+  color: white;
+  font-size: 21px;
+  font-weight: 800;
+  box-shadow: 0 4px 12px rgba(0, 90, 45, 0.18);
+}
+
+/* Plans */
+.plans-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+/* Plan Card */
+.plan-card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid #dce8df;
+  box-shadow: 0 7px 22px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.plan-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.13);
+}
+
+.plan-card-header {
+  padding: 17px;
+  text-align: center;
+  background: linear-gradient(135deg, #0b7540, #12a85b);
+  color: white;
+}
+
+.plan-card-header h3 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.plan-card-header p {
+  margin: 5px 0 0;
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+/* Plan information */
+.plan-info {
+  padding: 18px;
+}
+
+.plan-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 11px 0;
+  border-bottom: 1px solid #edf1ee;
+  font-size: 15px;
+}
+
+.plan-row:last-child {
+  border-bottom: none;
+}
+
+.plan-row span {
+  color: #66736a;
+}
+
+.plan-row b {
+  color: #17251b;
+}
+
+/* Price */
+.plan-price {
+  color: #08753e !important;
+  font-size: 23px;
+}
+
+/* Total earning */
+.total-row {
+  margin-top: 8px;
+  padding: 13px;
+  border-radius: 10px;
+  background: #eaf8ee;
+}
+
+.total-row span {
+  color: #075c32;
+  font-weight: 700;
+}
+
+.total-row b {
+  color: #075c32;
+  font-size: 20px;
+}
+
+/* Buy button */
+.plan-button {
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  padding: 13px;
+  margin-top: 14px;
+  background: linear-gradient(135deg, #075c32, #0ca653);
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.plan-button:hover {
+  transform: scale(1.02);
+  background: linear-gradient(135deg, #064b2a, #088e45);
+}
+
+/* Coming Soon */
+.coming-soon {
+  max-width: 1200px;
+  margin: 35px auto;
+  padding: 0 18px;
+}
+
+.coming-soon-box {
+  background: white;
+  border: 2px dashed #8ab79a;
+  border-radius: 20px;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.coming-soon-box h2 {
+  margin: 0;
+  color: #075c32;
+  font-size: 27px;
+}
+
+.coming-soon-box p {
+  color: #69756d;
+  margin: 8px 0 0;
+}
+
+.coming-soon-items {
+  margin-top: 22px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.coming-item {
+  background: #f3f8f4;
+  border-radius: 14px;
+  padding: 18px;
+}
+
+.coming-item .icon {
+  font-size: 35px;
+  margin-bottom: 8px;
+}
+
+.coming-item h3 {
+  margin: 0;
+  color: #075c32;
+  font-size: 17px;
+}
+
+.coming-item p {
+  margin: 5px 0 0;
+  font-size: 13px;
+}
+
+/* Footer */
+.nexa-footer {
+  margin-top: 45px;
+  padding: 28px 18px;
+  background: #063d23;
+  color: white;
+  text-align: center;
+}
+
+.nexa-footer h3 {
+  margin: 0 0 12px;
+  font-size: 22px;
+}
+
+.nexa-footer-info {
+  max-width: 700px;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  flex-wrap: wrap;
+}
+
+.nexa-footer-info div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.nexa-footer-info span {
+  font-size: 13px;
+  opacity: 0.75;
+}
+
+.nexa-footer-info b {
+  font-size: 18px;
+}
+
+.nexa-footer p {
+  margin: 22px 0 0;
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+/* Mobile */
+@media (max-width: 800px) {
+
+  .nexa-header h1 {
+    font-size: 26px;
+  }
+
+  .nexa-hero-box {
+    min-height: 230px;
+    padding: 25px;
+  }
+
+  .nexa-hero-content h2 {
+    font-size: 27px;
+  }
+
+  .nexa-hero-content p {
+    font-size: 15px;
+  }
+
+  .nexa-rewards {
+    grid-template-columns: 1fr;
+  }
+
+  .plans-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .coming-soon-items {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Small mobile */
+@media (max-width: 480px) {
+
+  .nexa-header {
+    padding: 18px 12px;
+  }
+
+  .nexa-header h1 {
+    font-size: 23px;
+  }
+
+  .nexa-section-title h2 {
+    font-size: 24px;
+  }
+
+  .level-title {
+    font-size: 19px;
+  }
+
+  .nexa-hero {
+    padding: 14px 10px 5px;
+  }
+
+  .nexa-hero-box {
+    min-height: 210px;
+    padding: 20px;
+    border-radius: 16px;
+  }
+
+  .nexa-hero-content h2 {
+    font-size: 23px;
+  }
+
+  .nexa-hero-content p {
+    font-size: 14px;
+  }
+
+  .nexa-section,
+  .coming-soon {
+    padding: 0 10px;
+  }
+
+  .plan-card {
+    border-radius: 16px;
+  }
+
+  .reward-box b {
+    font-size: 22px;
+  }
+}
